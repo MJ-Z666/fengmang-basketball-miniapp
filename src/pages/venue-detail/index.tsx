@@ -68,7 +68,7 @@ const VenueDetailPage = () => {
         <View className="bg-[#333333] rounded-lg p-4">
           <Text className="block text-xl font-bold text-[#FF6B00] mb-3">锋芒篮球中心</Text>
           <Text className="block text-sm text-gray-400 mb-4">
-            专业篮球训练场馆，为青少年和成人提供优质的篮球培训服务。
+            专业篮球训练场馆，为青少年和成人提供优质的篮球体验。
           </Text>
 
           <View className="flex flex-row items-center mb-2" onClick={handleNavigation}>
