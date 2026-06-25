@@ -12,9 +12,9 @@ const venueImages = [
 
 // 课程数据
 const courses = [
-  { name: '青训基础班', age: '6-12岁', price: '2000元/期', desc: '篮球基础技能训练' },
-  { name: '青训提高班', age: '12-16岁', price: '3000元/期', desc: '进阶技巧与战术训练' },
-  { name: '成人培训班', age: '16岁以上', price: '1500元/期', desc: '成人篮球技能提升' }
+  { name: '兴趣启蒙班', age: '零基础', desc: '球感培养、基础动作、趣味训练' },
+  { name: '青训精英营', age: '有一定基础', desc: '体能强化、技术精细化、团队配合' },
+  { name: '校队梯队通道', age: '表现优秀', desc: '承德县一中篮球梯队' }
 ]
 
 // 荣誉数据
@@ -117,14 +117,15 @@ const VenuePage = () => {
             <ChevronRight size={20} color="#FF6B00" onClick={() => handleNavigateTo('/pages/courses/index')} />
           </View>
 
-          <Text className="block text-sm text-gray-400 mb-2">课程体系</Text>
+          <Text className="block text-sm text-gray-300 leading-relaxed mb-3">
+            承德市唯一具备专业资质的青少年篮球俱乐部，2025年承德市体育局授予承德市篮球人才后备基地。
+          </Text>
+          
+          <Text className="block text-sm text-gray-400 mb-2">训练体系</Text>
           {courses.map((course, index) => (
             <View key={index} className="bg-[#1A1A1A] rounded-lg p-3 mb-2">
-              <View className="flex flex-row items-center justify-between">
-                <Text className="block text-white font-semibold">{course.name}</Text>
-                <Badge className="bg-[#FF6B00] text-white">{course.price}</Badge>
-              </View>
-              <Text className="block text-sm text-gray-400 mt-1">适龄：{course.age}</Text>
+              <Text className="block text-white font-semibold">{course.name}</Text>
+              <Text className="block text-sm text-gray-400 mt-1">适合：{course.age}</Text>
               <Text className="block text-sm text-gray-400">{course.desc}</Text>
             </View>
           ))}

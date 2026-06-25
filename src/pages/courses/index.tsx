@@ -1,123 +1,125 @@
 import { View, Text } from '@tarojs/components'
 import Taro from '@tarojs/taro'
-import { Clock, User, Phone } from 'lucide-react-taro'
-import { Badge } from '@/components/ui/badge'
+import { Award, Users, Target, Lightbulb } from 'lucide-react-taro'
 import { Button } from '@/components/ui/button'
-
-// 课程数据
-const coursesData = [
-  {
-    id: 1,
-    name: '青训基础班',
-    age: '6-12岁',
-    price: '2000元/期',
-    duration: '12课时',
-    desc: '篮球基础技能训练，包括运球、传球、投篮等基本动作的教学和练习。',
-    features: ['专业教练指导', '科学训练体系', '小班教学', '定期考核评估']
-  },
-  {
-    id: 2,
-    name: '青训提高班',
-    age: '12-16岁',
-    price: '3000元/期',
-    duration: '16课时',
-    desc: '进阶技巧与战术训练，包括防守技巧、进攻战术、团队配合等。',
-    features: ['战术训练', '比赛模拟', '体能提升', '个性化指导']
-  },
-  {
-    id: 3,
-    name: '成人培训班',
-    age: '16岁以上',
-    price: '1500元/期',
-    duration: '10课时',
-    desc: '成人篮球技能提升课程，适合想提高篮球水平的成年人。',
-    features: ['灵活时间安排', '实用技巧', '体能训练', '社交篮球']
-  },
-  {
-    id: 4,
-    name: '一对一私教',
-    age: '不限年龄',
-    price: '300元/小时',
-    duration: '按需安排',
-    desc: '个性化篮球技术指导，根据学员情况量身定制训练计划。',
-    features: ['个性化定制', '一对一指导', '灵活时间', '快速提升']
-  }
-]
+import { Card, CardContent } from '@/components/ui/card'
 
 const CoursesPage = () => {
   const handleNavigateToTrial = () => {
     Taro.navigateTo({ url: '/pages/trial-booking/index' })
   }
 
-  const handleCall = () => {
-    Taro.makePhoneCall({ phoneNumber: '15632408884' })
-  }
-
   return (
-    <View className="min-h-screen bg-[#1A1A1A] pb-20">
-      {/* 页面标题 */}
-      <View className="px-4 pt-4 pb-2">
-        <Text className="block text-xl font-bold text-[#FF6B00]">青训简介</Text>
-        <Text className="block text-sm text-gray-400 mt-1">锋芒篮球中心提供专业的青少年篮球培训</Text>
+    <View className="min-h-screen bg-[#1A1A1A]">
+      {/* 俱乐部简介 */}
+      <View className="p-4">
+        <Text className="block text-xl font-bold text-white mb-4">俱乐部简介</Text>
+        <Text className="block text-sm text-gray-300 leading-relaxed mb-3">
+          承德锋芒青少年篮球俱乐部，是承德市目前唯一一家具备专业资质的青少年篮球俱乐部，2025年承德市体育局授予承德市篮球人才后备基地，2026年与承德县第一中学签订"体教融合"战略合作，被承德县第一中学授予篮球梯队合作单位。
+        </Text>
+        <Text className="block text-sm text-gray-300 leading-relaxed mb-3">
+          俱乐部以"体系化培养"为核心理念，致力于打造承德地区最具专业性的篮球青训平台。
+        </Text>
+        <Text className="block text-sm text-gray-300 leading-relaxed">
+          不同于传统篮球培训班，锋芒拥有完整的青训体系——从兴趣启蒙到竞技提升再到梯队输送，从日常训练到正式赛事，为每一位热爱篮球的青少年提供清晰的成长路径。
+        </Text>
       </View>
 
-      {/* 课程体系 */}
-      <View className="px-4 mt-4">
-        <Text className="block text-lg font-semibold text-[#FF6B00] mb-3">课程体系</Text>
-        
-        {coursesData.map((course) => (
-          <View key={course.id} className="bg-[#333333] rounded-lg p-4 mb-4">
-            <View className="flex flex-row items-center justify-between mb-2">
-              <Text className="block text-lg font-semibold text-white">{course.name}</Text>
-              <Badge className="bg-[#FF6B00]">{course.price}</Badge>
-            </View>
-
-            <View className="flex flex-row items-center gap-4 mb-2">
-              <View className="flex flex-row items-center">
-                <User size={14} color="#FF6B00" />
-                <Text className="block text-sm text-gray-300 ml-1">{course.age}</Text>
-              </View>
-              <View className="flex flex-row items-center">
-                <Clock size={14} color="#FF6B00" />
-                <Text className="block text-sm text-gray-300 ml-1">{course.duration}</Text>
-              </View>
-            </View>
-
-            <Text className="block text-sm text-gray-400 mb-2">{course.desc}</Text>
-
-            <View className="flex flex-row gap-2 flex-wrap">
-              {course.features.map((feature, index) => (
-                <Badge key={index} className="bg-[#1A1A1A] border border-[#FF6B00]">
-                  <Text className="text-xs">{feature}</Text>
-                </Badge>
-              ))}
-            </View>
-          </View>
-        ))}
-      </View>
-
-      {/* 预约试课 */}
-      <View className="px-4 mt-4">
-        <View className="bg-[#333333] rounded-lg p-4">
-          <Text className="block text-lg font-semibold text-white mb-3">预约试课</Text>
-          <Text className="block text-sm text-gray-400 mb-4">
-            如果您对我们的课程感兴趣，欢迎预约试课体验。
-          </Text>
-          <View className="flex flex-row gap-3">
-            <View className="flex-1">
-              <Button className="w-full bg-[#FF6B00]" onClick={handleNavigateToTrial}>
-                <CalendarDays size={16} color="#fff" className="mr-1" />
-                <Text className="text-white">预约试课</Text>
-              </Button>
-            </View>
-            <View className="flex-1">
-              <Button className="w-full bg-[#1A1A1A] border border-[#FF6B00]" onClick={handleCall}>
-                <Phone size={16} color="#FF6B00" className="mr-1" />
-                <Text className="text-[#FF6B00]">电话咨询</Text>
-              </Button>
-            </View>
-          </View>
+      {/* 教练团队 */}
+      <View className="p-4 bg-[#252525] mx-4 rounded-xl mb-4">
+        <View className="flex items-center mb-4">
+          <Award size={24} color="#FF6B00" />
+          <Text className="block text-lg font-bold text-white ml-2">教练团队</Text>
         </View>
+        
+        <View className="bg-[#1A1A1A] rounded-lg p-4 mb-3">
+          <Text className="block text-base font-bold text-[#FF6B00] mb-2">主教练：张琦</Text>
+          <Text className="block text-sm text-gray-300 mb-1">• 国家中级篮球教练员</Text>
+          <Text className="block text-sm text-gray-300 mb-1">• 承德市男篮（丙组）主教练</Text>
+          <Text className="block text-sm text-gray-300 mb-1">• 承德县第一中学篮球梯队主教练</Text>
+          <Text className="block text-sm text-gray-300 mb-1">• 2025年河北省青少年（丙组）篮球锦标赛冠军</Text>
+          <Text className="block text-sm text-gray-300">• 2025年获河北省优秀教练员</Text>
+        </View>
+        
+        <Text className="block text-sm text-gray-400 leading-relaxed">
+          教练团队具备省级赛事冠军执教经验，坚持"扎实基础，尊重自然生长规律，因材施训"，让每一位学员都能在正规化、系统化的训练环境中成长。
+        </Text>
+      </View>
+
+      {/* 训练体系 */}
+      <View className="p-4">
+        <View className="flex items-center mb-4">
+          <Target size={24} color="#FF6B00" />
+          <Text className="block text-lg font-bold text-white ml-2">训练体系</Text>
+        </View>
+        
+        <Text className="block text-sm text-gray-400 mb-4">俱乐部设有完善的梯队培养体系：</Text>
+
+        {/* 兴趣启蒙班 */}
+        <Card className="mb-3 bg-[#252525] border-none">
+          <CardContent className="p-4">
+            <Text className="block text-base font-bold text-[#FF6B00] mb-2">兴趣启蒙班</Text>
+            <Text className="block text-sm text-gray-300 leading-relaxed">
+              面向零基础及初级篮球爱好者，以球感培养、基础动作、趣味训练为主，重在激发兴趣、建立运动习惯。
+            </Text>
+          </CardContent>
+        </Card>
+
+        {/* 青训精英营 */}
+        <Card className="mb-3 bg-[#252525] border-none">
+          <CardContent className="p-4">
+            <Text className="block text-base font-bold text-[#FF6B00] mb-2">青训精英营</Text>
+            <Text className="block text-sm text-gray-300 leading-relaxed mb-2">
+              面向有一定基础、追求竞技水平的队员，训练内容包括：
+            </Text>
+            <Text className="block text-sm text-gray-300 mb-1">• 体能强化与力量训练</Text>
+            <Text className="block text-sm text-gray-300 mb-1">• 个人技术精细化与团队配合</Text>
+            <Text className="block text-sm text-gray-300">• 每期结束进行系统评估，出具训练反馈报告</Text>
+          </CardContent>
+        </Card>
+
+        {/* 校队梯队通道 */}
+        <Card className="mb-3 bg-[#252525] border-none">
+          <CardContent className="p-4">
+            <Text className="block text-base font-bold text-[#FF6B00] mb-2">校队梯队通道</Text>
+            <Text className="block text-sm text-gray-300 leading-relaxed">
+              表现优秀的队员可进入承德县一中篮球梯队，接受更高水平的训练和文化课学习，让篮球助力孩子成长。
+            </Text>
+          </CardContent>
+        </Card>
+      </View>
+
+      {/* 我们的理念 */}
+      <View className="p-4 bg-[#252525] mx-4 rounded-xl mb-4">
+        <View className="flex items-center mb-4">
+          <Lightbulb size={24} color="#FF6B00" />
+          <Text className="block text-lg font-bold text-white ml-2">我们的理念</Text>
+        </View>
+
+        <View className="mb-4">
+          <Text className="block text-base font-bold text-white mb-1">不是教球，是带队</Text>
+          <Text className="block text-sm text-gray-400">我们培养的不仅是篮球技能，更是团队精神和竞技素养</Text>
+        </View>
+
+        <View className="mb-4">
+          <Text className="block text-base font-bold text-white mb-1">不是上课，是成长</Text>
+          <Text className="block text-sm text-gray-400">从兴趣到专业，从个人到团队，从训练到比赛</Text>
+        </View>
+
+        <View>
+          <Text className="block text-base font-bold text-white mb-1">有体系，有出口</Text>
+          <Text className="block text-sm text-gray-400">兴趣班 → 青训营 → 梯队 → 校队 → 升学及正式赛事</Text>
+        </View>
+      </View>
+
+      {/* 预约试训按钮 */}
+      <View className="p-4 pb-8">
+        <Button 
+          className="w-full bg-[#FF6B00] text-white font-bold py-4 rounded-xl"
+          onClick={handleNavigateToTrial}
+        >
+          <Text className="text-white font-bold">预约试训</Text>
+        </Button>
       </View>
     </View>
   )
