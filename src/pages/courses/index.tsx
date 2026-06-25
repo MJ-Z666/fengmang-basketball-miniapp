@@ -37,7 +37,7 @@ const CoursesPage = () => {
           <Text className="block text-sm text-gray-300 mb-1">• 国家中级篮球教练员</Text>
           <Text className="block text-sm text-gray-300 mb-1">• 承德市男篮（丙组）主教练</Text>
           <Text className="block text-sm text-gray-300 mb-1">• 承德县第一中学篮球梯队主教练</Text>
-          <Text className="block text-sm text-gray-300 mb-1">• 2025年河北省青少年（丙组）篮球锦标赛冠军</Text>
+          <Text className="block text-sm text-gray-300 mb-1">• 2025年河北省青少年篮球锦标赛（丙组）冠军</Text>
           <Text className="block text-sm text-gray-300">• 2025年获河北省优秀教练员</Text>
         </View>
         
