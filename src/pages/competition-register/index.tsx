@@ -6,14 +6,12 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import { Badge } from '@/components/ui/badge'
 import { Network } from '@/network'
 
 const CompetitionRegisterPage = () => {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
-    project: '',
     note: ''
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -30,10 +28,6 @@ const CompetitionRegisterPage = () => {
     }
     if (!formData.phone.trim()) {
       Taro.showToast({ title: '请输入手机号', icon: 'none' })
-      return
-    }
-    if (!formData.project.trim()) {
-      Taro.showToast({ title: '请选择参赛项目', icon: 'none' })
       return
     }
 
@@ -62,7 +56,7 @@ const CompetitionRegisterPage = () => {
       Taro.showToast({ title: '报名成功，请等待工作人员确认', icon: 'success', duration: 2000 })
       
       // 清空表单
-      setFormData({ name: '', phone: '', project: '', note: '' })
+      setFormData({ name: '', phone: '', note: '' })
 
       // 返回上一页
       setTimeout(() => {
@@ -97,8 +91,6 @@ const CompetitionRegisterPage = () => {
       Taro.showToast({ title: '上传失败', icon: 'none' })
     }
   }
-
-  const projectOptions = ['锋芒杯个人赛', '锋芒杯团队赛', '暑期训练营', '青少年联赛']
 
   return (
     <View className="min-h-screen bg-[#1A1A1A] pb-20">
@@ -135,22 +127,6 @@ const CompetitionRegisterPage = () => {
                 value={formData.phone}
                 onInput={(e) => handleInputChange('phone', e.detail.value)}
               />
-            </View>
-          </View>
-
-          {/* 参赛项目 */}
-          <View className="mb-4">
-            <Label className="text-white mb-2 block">参赛项目</Label>
-            <View className="flex flex-row gap-2 flex-wrap">
-              {projectOptions.map((option) => (
-                <Badge 
-                  key={option}
-                  className={formData.project === option ? 'bg-[#FF6B00]' : 'bg-[#1A1A1A]'}
-                  onClick={() => handleInputChange('project', option)}
-                >
-                  <Text className="text-sm">{option}</Text>
-                </Badge>
-              ))}
             </View>
           </View>
 
