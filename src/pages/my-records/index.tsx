@@ -60,17 +60,17 @@ const MyRecordsPage = () => {
         <Text className="block text-xl font-bold text-[#FF6B00]">我的报名记录</Text>
       </View>
 
-      {/* 试课预约记录 */}
+      {/* 试训预约记录 */}
       <View className="px-4 mt-4">
         <View className="bg-[#333333] rounded-lg p-4">
           <View className="flex flex-row items-center mb-3">
             <Calendar size={20} color="#FF6B00" />
-            <Text className="block text-lg font-semibold text-white ml-2">试课预约</Text>
+            <Text className="block text-lg font-semibold text-white ml-2">试训预约</Text>
           </View>
 
           {trialBookings.length === 0 ? (
             <View className="py-8 flex flex-col items-center">
-              <Text className="block text-sm text-gray-400">暂无试课预约记录</Text>
+              <Text className="block text-sm text-gray-400">暂无试训预约记录</Text>
             </View>
           ) : (
             trialBookings.map((booking) => (

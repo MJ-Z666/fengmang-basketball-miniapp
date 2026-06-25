@@ -84,14 +84,14 @@ const ProfilePage = () => {
       {/* 功能入口 */}
       <View className="px-4 mt-2">
         <View className="bg-[#333333] rounded-lg">
-          {/* 试课约课 */}
+          {/* 试训预约 */}
           <View 
             className="flex flex-row items-center justify-between p-4 border-b border-[#444444]"
             onClick={() => handleNavigateTo('/pages/trial-booking/index')}
           >
             <View className="flex flex-row items-center">
               <Calendar size={20} color="#FF6B00" />
-              <Text className="block text-white ml-3">试课约课</Text>
+              <Text className="block text-white ml-3">试训预约</Text>
             </View>
             <ChevronRight size={20} color="#666666" />
           </View>

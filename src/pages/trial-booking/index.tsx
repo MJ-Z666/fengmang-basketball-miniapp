@@ -91,7 +91,7 @@ const TrialBookingPage = () => {
     <View className="min-h-screen bg-[#1A1A1A] pb-20">
       {/* 页面标题 */}
       <View className="px-4 pt-4 pb-2">
-        <Text className="block text-xl font-bold text-[#FF6B00]">试课约课</Text>
+        <Text className="block text-xl font-bold text-[#FF6B00]">试训预约</Text>
         <Text className="block text-sm text-gray-400 mt-1">填写以下信息，工作人员将尽快联系您安排试课</Text>
       </View>
 
