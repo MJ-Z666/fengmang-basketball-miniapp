@@ -102,7 +102,7 @@ const CompetitionRegisterPage = () => {
             <Label className="text-white mb-2 block">备注（选填）</Label>
             <View className="bg-[#1A1A1A] rounded-lg p-3">
               <Textarea
-                style={{ width: '100%', minHeight: '80px', backgroundColor: 'transparent', color: '#fff' }}
+                style={{ width: '100%', minHeight: '80px', backgroundColor: '#1A1A1A', color: '#fff', border: 'none' }}
                 placeholder="请输入其他备注信息..."
                 placeholderStyle="color: #666"
                 value={formData.note}
