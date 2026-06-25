@@ -2,7 +2,7 @@
   "miniprogramRoot": "./dist",
   "projectname": "coze-mini-program",
   "description": "test",
-  "appid": "touristappid",
+  "appid": "wx21c4044bf87ea1bb",
   "setting": {
     "urlCheck": true,
     "es6": false,
