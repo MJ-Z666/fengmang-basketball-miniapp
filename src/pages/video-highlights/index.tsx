@@ -13,11 +13,11 @@ const VideoHighlightsPage = () => {
   return (
     <View className="min-h-screen bg-[#1A1A1A] flex flex-col items-center justify-center px-4 py-8">
       {/* 抖音二维码 */}
-      <View className="bg-white rounded-2xl p-4 shadow-lg">
+      <View className="bg-white rounded-xl p-2 shadow-lg">
         <Image
           src={qrCodeUrl}
           mode="widthFix"
-          className="w-64 rounded-lg"
+          className="w-56 rounded"
         />
       </View>
 
