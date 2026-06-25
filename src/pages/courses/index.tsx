@@ -1,6 +1,6 @@
 import { View, Text } from '@tarojs/components'
 import Taro from '@tarojs/taro'
-import { Award, Users, Target, Lightbulb } from 'lucide-react-taro'
+import { Award, Target, Lightbulb } from 'lucide-react-taro'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 
@@ -15,10 +15,10 @@ const CoursesPage = () => {
       <View className="p-4">
         <Text className="block text-xl font-bold text-white mb-4">俱乐部简介</Text>
         <Text className="block text-sm text-gray-300 leading-relaxed mb-3">
-          承德锋芒青少年篮球俱乐部，是承德市目前唯一一家具备专业资质的青少年篮球俱乐部，2025年承德市体育局授予承德市篮球人才后备基地，2026年与承德县第一中学签订"体教融合"战略合作，被承德县第一中学授予篮球梯队合作单位。
+          承德锋芒青少年篮球俱乐部，是承德市目前唯一一家具备专业资质的青少年篮球俱乐部，2025年承德市体育局授予承德市篮球人才后备基地，2026年与承德县第一中学签订&apos;体教融合&apos;战略合作，被承德县第一中学授予篮球梯队合作单位。
         </Text>
         <Text className="block text-sm text-gray-300 leading-relaxed mb-3">
-          俱乐部以"体系化培养"为核心理念，致力于打造承德地区最具专业性的篮球青训平台。
+          俱乐部以&apos;体系化培养&apos;为核心理念，致力于打造承德地区最具专业性的篮球青训平台。
         </Text>
         <Text className="block text-sm text-gray-300 leading-relaxed">
           不同于传统篮球培训班，锋芒拥有完整的青训体系——从兴趣启蒙到竞技提升再到梯队输送，从日常训练到正式赛事，为每一位热爱篮球的青少年提供清晰的成长路径。
@@ -42,7 +42,7 @@ const CoursesPage = () => {
         </View>
         
         <Text className="block text-sm text-gray-400 leading-relaxed">
-          教练团队具备省级赛事冠军执教经验，坚持"扎实基础，尊重自然生长规律，因材施训"，让每一位学员都能在正规化、系统化的训练环境中成长。
+          教练团队具备省级赛事冠军执教经验，坚持&apos;扎实基础，尊重自然生长规律，因材施训&apos;，让每一位学员都能在正规化、系统化的训练环境中成长。
         </Text>
       </View>
 
