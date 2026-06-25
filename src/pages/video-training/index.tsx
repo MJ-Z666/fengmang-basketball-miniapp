@@ -70,17 +70,28 @@ const VideoTrainingPage = () => {
         </View>
       </View>
 
-      {/* 抖音入口 */}
-      <View className="px-4 mt-4">
-        <View className="bg-[#333333] rounded-lg p-4 flex flex-row items-center justify-between" onClick={handleOpenDouyin}>
-          <View className="flex flex-row items-center">
+      {/* 抖音码 */}
+      <View className="px-4 mt-6">
+        <View className="bg-[#333333] rounded-lg p-4">
+          <View className="flex flex-row items-center justify-center mb-4">
             <Video size={24} color="#FF6B00" />
-            <View className="ml-3">
-              <Text className="block text-white font-semibold">关注抖音号</Text>
-              <Text className="block text-sm text-gray-400">{douyinId}</Text>
-            </View>
+            <Text className="block text-white font-semibold ml-2">扫码关注抖音号</Text>
           </View>
-          <ExternalLink size={20} color="#FF6B00" />
+          <View className="flex items-center justify-center">
+            <Image 
+              className="w-48 h-48 rounded-lg"
+              src="https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/video/douyin-qr_0f9ec2c4.jpg?sign=1784993784-e2ecb929b0-0-d74e071f725598b7878486a4ddfe9624289d1b4f8e179fa7a3ae8a17af6bae7b"
+              mode="aspectFit"
+            />
+          </View>
+          <View className="flex flex-row items-center justify-center mt-3">
+            <Text className="block text-sm text-gray-400">抖音号：</Text>
+            <Text className="block text-sm text-[#FF6B00] font-semibold">{douyinId}</Text>
+          </View>
+          <View className="flex flex-row items-center justify-center mt-2" onClick={handleOpenDouyin}>
+            <Text className="block text-xs text-gray-500">点击复制抖音号</Text>
+            <ExternalLink size={14} color="#FF6B00" className="ml-1" />
+          </View>
         </View>
       </View>
     </View>
