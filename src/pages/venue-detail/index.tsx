@@ -24,7 +24,7 @@ const facilities = [
 
 const VenueDetailPage = () => {
   const handleCall = () => {
-    Taro.makePhoneCall({ phoneNumber: '15632408884' })
+    Taro.makePhoneCall({ phoneNumber: '0314-2521700' })
   }
 
   const handleNavigation = () => {
@@ -83,7 +83,7 @@ const VenueDetailPage = () => {
 
           <View className="flex flex-row items-center mb-4" onClick={handleCall}>
             <Phone size={16} color="#FF6B00" />
-            <Text className="block text-sm text-gray-300 ml-2">联系电话：15632408884</Text>
+            <Text className="block text-sm text-gray-300 ml-2">联系电话：0314-2521700</Text>
           </View>
 
           <View className="flex flex-row gap-3">
