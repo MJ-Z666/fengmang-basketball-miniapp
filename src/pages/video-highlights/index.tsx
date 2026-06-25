@@ -2,7 +2,7 @@ import { View, Text, Image } from '@tarojs/components'
 import Taro from '@tarojs/taro'
 
 const VideoHighlightsPage = () => {
-  const douyinId = '42993984224'
+  const douyinId = '65929759996'
   const qrCodeUrl = 'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/highlights/highlights-qr_0b37553e.jpg?sign=1784994074-71d3eed69d-0-cb8235de5bcc6dcb84b0ade6ccadbaaf0dd03bc324cc36efcaf00d6ff093c670'
 
   const handleCopyDouyinId = () => {
