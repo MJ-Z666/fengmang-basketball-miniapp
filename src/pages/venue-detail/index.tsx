@@ -1,6 +1,6 @@
 import { View, Text, Image, Swiper, SwiperItem } from '@tarojs/components'
 import Taro from '@tarojs/taro'
-import { MapPin, Phone, Clock, CalendarDays } from 'lucide-react-taro'
+import { MapPin, Phone, Clock } from 'lucide-react-taro'
 import { Button } from '@/components/ui/button'
 
 
@@ -25,10 +25,6 @@ const VenueDetailPage = () => {
       address: '河北省承德市双桥区红石砬沟建材市场院内',
       scale: 18
     })
-  }
-
-  const handleNavigateToTrial = () => {
-    Taro.navigateTo({ url: '/pages/trial-booking/index' })
   }
 
   return (
@@ -93,19 +89,6 @@ const VenueDetailPage = () => {
         </View>
       </View>
 
-      {/* 预约试课 */}
-      <View className="px-4 mt-4">
-        <View className="bg-[#333333] rounded-lg p-4">
-          <Text className="block text-lg font-semibold text-white mb-3">欢迎参观体验</Text>
-          <Text className="block text-sm text-gray-400 mb-4">
-            如果您对我们的场馆感兴趣，欢迎预约试课或实地参观。
-          </Text>
-          <Button className="w-full bg-[#FF6B00]" onClick={handleNavigateToTrial}>
-            <CalendarDays size={16} color="#fff" className="mr-1" />
-            <Text className="text-white">预约试课</Text>
-          </Button>
-        </View>
-      </View>
     </View>
   )
 }
