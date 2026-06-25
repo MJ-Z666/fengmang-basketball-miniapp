@@ -80,7 +80,7 @@ const IndexPage = () => {
         <View className="bg-[#333333] rounded-lg p-4">
           <Text className="block text-lg font-semibold text-[#FF6B00] mb-2">联系我们</Text>
           <Text className="block text-sm text-gray-400 mb-1">地址：河北省承德市双桥区红石砬沟建材市场院内</Text>
-          <Text className="block text-sm text-gray-400">电话：15632408884</Text>
+          <Text className="block text-sm text-gray-400">电话：0314-2521700</Text>
         </View>
       </View>
     </View>
