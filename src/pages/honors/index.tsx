@@ -24,7 +24,7 @@ const HonorsPage = () => {
       <View className="mb-8 flex flex-col items-center">
         <Image 
           className="rounded-lg shadow-lg"
-          style={{ width: '80%', maxWidth: '300px' }}
+          style={{ width: '90%', maxWidth: '450px' }}
           src="https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/honors/sports-bureau-letter_e7164623.jpg?sign=1784994502-a6f5507174-0-8b36dcd46eacd7249f01d887f6fab0aaa0c874e83559eced6eafe717206421f8"
           mode="widthFix"
         />
@@ -39,7 +39,7 @@ const HonorsPage = () => {
       <View className="mb-8 flex flex-col items-center">
         <Image 
           className="rounded-lg shadow-lg"
-          style={{ width: '80%', maxWidth: '300px' }}
+          style={{ width: '90%', maxWidth: '450px' }}
           src="https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/honors/basketball-assoc-letter_02066161.jpg?sign=1784994503-209554683f-0-6f65ceaae80eedd903ecbda72ec88235f74005521831f54aafb52af6d8a6d761"
           mode="widthFix"
         />
