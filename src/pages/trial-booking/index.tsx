@@ -175,11 +175,11 @@ const TrialBookingPage = () => {
             </Button>
           </View>
 
-          {/* 二维码占位图 */}
+          {/* 二维码 */}
           <View className="mt-4 flex flex-col items-center">
             <Image 
               className="w-48 h-48 rounded-lg"
-              src="https://placehold.co/200x200/333333/FF6B00?text=微信二维码"
+              src="https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/trial-booking/wechat-qr_658333fa.jpg?sign=1813937045-60d1fc88c5-0-f71521ca8cfa5514df3d7d572c97c09f5e6d711fbb574fea64bdd44eda0306d6"
               mode="aspectFit"
             />
             <Text className="block text-sm text-gray-400 mt-2">扫码添加工作人员微信</Text>
