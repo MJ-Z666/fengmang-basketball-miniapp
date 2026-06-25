@@ -1,9 +1,8 @@
-import { View, Text, Image } from '@tarojs/components'
+import { View, Text } from '@tarojs/components'
 import Taro from '@tarojs/taro'
-import { Clock, User, BadgeCheck, CalendarDays, Phone } from 'lucide-react-taro'
+import { Clock, User, Phone } from 'lucide-react-taro'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { Separator } from '@/components/ui/separator'
 
 // 课程数据
 const coursesData = [
@@ -45,16 +44,6 @@ const coursesData = [
   }
 ]
 
-// 教练信息
-const coachInfo = {
-  name: '叶哥',
-  title: '主教练',
-  level: '国家一级篮球运动员',
-  experience: '10年执教经验',
-  achievements: ['省级联赛冠军', '市级比赛最佳教练', '培养多名优秀学员'],
-  image: 'https://placehold.co/150x150/333333/FF6B00?text=教练照片'
-}
-
 const CoursesPage = () => {
   const handleNavigateToTrial = () => {
     Taro.navigateTo({ url: '/pages/trial-booking/index' })
@@ -68,42 +57,8 @@ const CoursesPage = () => {
     <View className="min-h-screen bg-[#1A1A1A] pb-20">
       {/* 页面标题 */}
       <View className="px-4 pt-4 pb-2">
-        <Text className="block text-xl font-bold text-[#FF6B00]">课程介绍</Text>
-        <Text className="block text-sm text-gray-400 mt-1">锋芒篮球中心提供专业的篮球培训课程</Text>
-      </View>
-
-      {/* 师资力量 */}
-      <View className="px-4 mt-4">
-        <View className="bg-[#333333] rounded-lg p-4">
-          <Text className="block text-lg font-semibold text-[#FF6B00] mb-3">师资力量</Text>
-          
-          <View className="flex flex-row items-center">
-            <Image 
-              className="w-24 h-24 rounded-lg"
-              src={coachInfo.image}
-              mode="aspectFill"
-            />
-            <View className="ml-4 flex-1">
-              <Text className="block text-xl font-bold text-white">{coachInfo.name}</Text>
-              <Text className="block text-sm text-gray-300">{coachInfo.title}</Text>
-              <View className="flex flex-row items-center mt-1">
-                <BadgeCheck size={16} color="#FF6B00" />
-                <Text className="block text-sm text-[#FF6B00] ml-1">{coachInfo.level}</Text>
-              </View>
-              <Text className="block text-sm text-gray-400 mt-1">{coachInfo.experience}</Text>
-            </View>
-          </View>
-
-          <Separator className="bg-[#444444] my-3" />
-
-          <Text className="block text-sm text-gray-400 mb-2">主要成就</Text>
-          {coachInfo.achievements.map((achievement, index) => (
-            <View key={index} className="flex flex-row items-center mb-1">
-              <Badge className="bg-[#FF6B00] mr-2">荣誉</Badge>
-              <Text className="block text-sm text-gray-300">{achievement}</Text>
-            </View>
-          ))}
-        </View>
+        <Text className="block text-xl font-bold text-[#FF6B00]">青训简介</Text>
+        <Text className="block text-sm text-gray-400 mt-1">锋芒篮球中心提供专业的青少年篮球培训</Text>
       </View>
 
       {/* 课程体系 */}

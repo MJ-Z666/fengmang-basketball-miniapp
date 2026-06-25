@@ -3,7 +3,6 @@ import Taro from '@tarojs/taro'
 import { Phone, MapPin, Clock, Calendar, Trophy, ChevronRight } from 'lucide-react-taro'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import { Separator } from '@/components/ui/separator'
 
 // 场馆轮播图
 const venueImages = [
@@ -110,23 +109,13 @@ const VenuePage = () => {
         </View>
       </View>
 
-      {/* 课程介绍 */}
+      {/* 青训简介 */}
       <View className="px-4 mt-4">
         <View className="bg-[#333333] rounded-lg p-4">
           <View className="flex flex-row items-center justify-between mb-3">
-            <Text className="block text-lg font-semibold text-white">课程介绍</Text>
+            <Text className="block text-lg font-semibold text-white">青训简介</Text>
             <ChevronRight size={20} color="#FF6B00" onClick={() => handleNavigateTo('/pages/courses/index')} />
           </View>
-          
-          <View className="mb-4">
-            <Text className="block text-sm text-gray-400 mb-2">师资力量</Text>
-            <View className="bg-[#1A1A1A] rounded-lg p-3">
-              <Text className="block text-[#FF6B00] font-semibold">主教练：叶哥</Text>
-              <Text className="block text-sm text-gray-300">国家一级篮球运动员，10年执教经验</Text>
-            </View>
-          </View>
-
-          <Separator className="bg-[#444444] my-3" />
 
           <Text className="block text-sm text-gray-400 mb-2">课程体系</Text>
           {courses.map((course, index) => (

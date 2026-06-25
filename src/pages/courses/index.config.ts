@@ -1,3 +1,3 @@
 export default typeof definePageConfig === 'function'
-  ? definePageConfig({ navigationBarTitleText: '课程介绍' })
-  : { navigationBarTitleText: '课程介绍' }
+  ? definePageConfig({ navigationBarTitleText: '青训简介' })
+  : { navigationBarTitleText: '青训简介' }

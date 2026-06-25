@@ -5,7 +5,7 @@ import { Building, Video, User, Trophy, Calendar, Sparkles, Dumbbell, ClipboardL
 // 快捷入口配置
 const quickEntries = [
   { id: 'venue', name: '场馆介绍', icon: Building, path: '/pages/venue-detail/index' },
-  { id: 'courses', name: '课程介绍', icon: Dumbbell, path: '/pages/courses/index' },
+  { id: 'courses', name: '青训简介', icon: Dumbbell, path: '/pages/courses/index' },
   { id: 'trial', name: '试课约课', icon: Calendar, path: '/pages/trial-booking/index' },
   { id: 'honors', name: '荣誉墙', icon: Trophy, path: '/pages/honors/index' },
   { id: 'activities', name: '近期活动', icon: Sparkles, path: '/pages/activities/index' },
