@@ -11,7 +11,7 @@ const VideoTrainingPage = () => {
   }
 
   return (
-    <View className="min-h-screen bg-[#1A1A1A] flex flex-col items-center justify-center px-4">
+    <View className="min-h-screen bg-[#1A1A1A] flex flex-col items-center pt-12 px-4">
       {/* 抖音二维码 */}
       <View className="w-full max-w-xs">
         <View className="flex items-center justify-center">
@@ -21,9 +21,13 @@ const VideoTrainingPage = () => {
             mode="widthFix"
           />
         </View>
-        <View className="flex flex-row items-center justify-center mt-2" onClick={handleCopyDouyinId}>
-          <Text className="block text-xs text-gray-400">点击复制抖音号</Text>
-          <ExternalLink size={14} color="#FF6B00" className="ml-1" />
+        {/* 抖音号 */}
+        <View className="flex flex-col items-center justify-center mt-3" onClick={handleCopyDouyinId}>
+          <Text className="block text-sm text-gray-300 mb-1">抖音号：{douyinId}</Text>
+          <View className="flex flex-row items-center">
+            <Text className="block text-xs text-gray-400">点击复制</Text>
+            <ExternalLink size={14} color="#FF6B00" className="ml-1" />
+          </View>
         </View>
       </View>
     </View>
