@@ -5,11 +5,10 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Separator } from '@/components/ui/separator'
 
-// 场馆轮播图（占位图）
+// 场馆轮播图
 const venueImages = [
-  'https://placehold.co/750x400/333333/FF6B00?text=场馆外景',
-  'https://placehold.co/750x400/333333/FF6B00?text=训练场地',
-  'https://placehold.co/750x400/333333/FF6B00?text=休息区'
+  'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/venue/venue1_2f509022.jpg?sign=1784992186-eb9ff5bdde-0-5ae0e996b346e5e3023030034bd48e4ec785dc4c3aeba72ebd7ec6156d730933',
+  'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/venue/venue2_c29d1099.jpg?sign=1784992186-eaeedab6cb-0-fc1b4b6e0742acaddfe3d8898227e54c358ccd8605e18103f4fbd72a0e6d878a'
 ]
 
 // 课程数据
