@@ -15,11 +15,11 @@ const quickEntries = [
   { id: 'profile', name: '个人中心', icon: User, path: '/pages/profile/index' }
 ]
 
-// 轮播图数据（占位图，后续替换为真实场馆照片）
+// 轮播图数据
 const bannerList = [
-  { id: 1, image: 'https://placehold.co/750x300/1A1A1A/FF6B00?text=锋芒篮球中心', title: '专业篮球培训' },
-  { id: 2, image: 'https://placehold.co/750x300/1A1A1A/FF6B00?text=青训课程', title: '青少年训练营' },
-  { id: 3, image: 'https://placehold.co/750x300/1A1A1A/FF6B00?text=赛事活动', title: '精彩赛事' }
+  { id: 1, image: 'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/banner-home/banner-1_7212c13c.jpg?sign=1784995943-58d0d53175-0-80b636b3e86ff83946384c0f496f75bb36a308be52d3e6cdcf14f7f777c3222a', title: '锋芒篮球中心' },
+  { id: 2, image: 'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/banner-home/banner-2_1305ae45.jpg?sign=1784995943-99e438a8b0-0-a2a4f9572a3e2600e3ad7234f9efaa60c0058220556ab7b850a294c3dccc943c', title: '青训课程' },
+  { id: 3, image: 'https://coze-coding-project.tos.coze.site/coze_storage_7654044974438416384/banner-home/banner-3_8019eabd.jpg?sign=1784995944-fb9bc8cc97-0-5ccb87f20f6adb3479e21a922cfcbcf36d617c6858be7836cfef6b606ee67556', title: '精彩赛事' }
 ]
 
 const IndexPage = () => {
