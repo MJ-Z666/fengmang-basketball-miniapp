@@ -46,7 +46,7 @@ const ProfilePage = () => {
   }
 
   const handleCall = () => {
-    Taro.makePhoneCall({ phoneNumber: '15632408884' })
+    Taro.makePhoneCall({ phoneNumber: '03142521700' })
   }
 
   return (
@@ -129,7 +129,7 @@ const ProfilePage = () => {
           <View className="flex flex-row items-center justify-between" onClick={handleCall}>
             <View className="flex flex-row items-center">
               <Phone size={20} color="#FF6B00" />
-              <Text className="block text-sm text-gray-300 ml-2">客服电话：15632408884</Text>
+              <Text className="block text-sm text-gray-300 ml-2">客服电话：0314-2521700</Text>
             </View>
             <Button className="bg-[#FF6B00]" size="sm">
               <Text className="text-white text-xs">拨打</Text>
