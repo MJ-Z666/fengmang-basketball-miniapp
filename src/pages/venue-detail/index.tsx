@@ -2,7 +2,7 @@ import { View, Text, Image, Swiper, SwiperItem } from '@tarojs/components'
 import Taro from '@tarojs/taro'
 import { MapPin, Phone, Clock, CalendarDays } from 'lucide-react-taro'
 import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
+
 
 // 场馆图片
 const venueImages = [
@@ -10,16 +10,6 @@ const venueImages = [
   'https://placehold.co/750x400/333333/FF6B00?text=训练场地',
   'https://placehold.co/750x400/333333/FF6B00?text=休息区',
   'https://placehold.co/750x400/333333/FF6B00?text=更衣室'
-]
-
-// 场馆设施
-const facilities = [
-  '专业篮球场地',
-  '标准比赛篮筐',
-  '休息等候区',
-  '更衣淋浴设施',
-  '专业训练器材',
-  '空调系统'
 ]
 
 const VenueDetailPage = () => {
@@ -99,20 +89,6 @@ const VenueDetailPage = () => {
                 <Text className="text-[#FF6B00]">地图导航</Text>
               </Button>
             </View>
-          </View>
-        </View>
-      </View>
-
-      {/* 场馆设施 */}
-      <View className="px-4 mt-4">
-        <View className="bg-[#333333] rounded-lg p-4">
-          <Text className="block text-lg font-semibold text-[#FF6B00] mb-3">场馆设施</Text>
-          <View className="flex flex-row gap-2 flex-wrap">
-            {facilities.map((facility, index) => (
-              <Badge key={index} className="bg-[#1A1A1A] border border-[#FF6B00]">
-                <Text className="text-xs">{facility}</Text>
-              </Badge>
-            ))}
           </View>
         </View>
       </View>
